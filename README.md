@@ -20,6 +20,7 @@
 | :--- | :--- | :--- | :--- |
 | [**SolidWorks-Agent**](https://github.com/HoraciaHidir/SolidWorks-Agent) | Zero-dependency C# Model Context Protocol (MCP) server (23 tools), CLI, live CAD HUD overlay, and Antigravity skill driving local SOLIDWORKS desktop sessions via COM Interop. | `C#` · `.NET 4.8` · `SOLIDWORKS API` · `MCP` | [EN](https://github.com/HoraciaHidir/SolidWorks-Agent/blob/main/README.md) · [TR](https://github.com/HoraciaHidir/SolidWorks-Agent/blob/main/README.tr.md) |
 | [**Mech-Shorts-Agent**](https://github.com/HoraciaHidir/Mech-Shorts-Agent) | Autonomous mechanical & automotive engineering video pipeline with **52** procedural React + SVG cutaway scenes and **50** episode specs across `9:16` Shorts and `16:9` documentaries. | `TypeScript` · `React` · `Remotion V4` · `Python` | [EN](https://github.com/HoraciaHidir/Mech-Shorts-Agent/blob/main/README.md) · [TR](https://github.com/HoraciaHidir/Mech-Shorts-Agent/blob/main/README.tr.md) |
+| [**KatanaPowerToggle**](https://github.com/HoraciaHidir/KatanaPowerToggle) | Lightweight, zero-dependency Windows power mode switcher for NVIDIA Optimus laptops — dynamic refresh-rate toggle, dGPU disable/enable, protected process cleanup, Auto Mode & non-waking telemetry. | `C#` · `.NET 4.x` · `WinForms` · `Win32 / WMI` | [EN](https://github.com/HoraciaHidir/KatanaPowerToggle/blob/main/README.md) · [TR](https://github.com/HoraciaHidir/KatanaPowerToggle/blob/main/README.tr.md) |
 
 ---
 
